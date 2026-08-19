@@ -1,0 +1,3 @@
+- insert:
+    - id: shortid
+      name: 'dsh-shortid'
